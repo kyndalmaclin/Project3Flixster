@@ -1,6 +1,6 @@
 # Unit 4: Project 4 - Flixster Multiscreen
 
-Submitted by: **[YOUR NAME]**
+Submitted by: **[Kyndal Maclin]**
 
 **Flixster Multiscreen** is an Android app that shows the top-rated movies from The Movie Database API in a poster grid. Tapping a movie opens a details screen with its backdrop, star rating, vote count, release date, language, and full overview.
 
